@@ -1,6 +1,6 @@
 # Sona Coalition — acerca de
 
-**[EN](./README.md)**
+*[EN](./README.md)* | **ES**
 
 La sona pública de la coalición: quiénes somos, por qué existimos y qué estamos construyendo — en documentos hechos para ser leídos.
 
@@ -8,7 +8,7 @@ La sona pública de la coalición: quiénes somos, por qué existimos y qué est
 
 | Ruta | Qué es |
 | --- | --- |
-| [`strategy-and-motivation.md`](./strategy-and-motivation.es.md) ([en](./strategy-and-motivation.md)) | Por qué existe la coalición, por qué ahora, y qué estamos haciendo al respecto. |
+| [`strategy-and-motivation.es.md`](./strategy-and-motivation.es.md) | Por qué existe la coalición, y por qué ahora. |
 
 Más secciones de la arquitectura de la coalición se unirán a medida que se escriban. Los documentos aquí son bilingües (inglés y castellano) desde el principio.
 
