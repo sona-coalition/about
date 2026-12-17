@@ -1,3 +1,4 @@
 # Governance
 
-**[EN](./en-README.md)** | **[ES](./es-LEEME.md)**
+- [en-README.md](./en-README.md)
+- [es-LEEME.md](./es-LEEME.md)

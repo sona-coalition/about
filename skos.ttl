@@ -22,10 +22,3 @@
     skos:prefLabel "en-README.md"@en ;
     skos:prefLabel "es-LEEME.md"@es .
 
-:governance-readme a skos:Concept ; skos:inScheme :scheme ;
-    skos:prefLabel "governance/en-README.md"@en ;
-    skos:prefLabel "governance/es-LEEME.md"@es .
-
-:governance-multilingual-naming-standards a skos:Concept ; skos:inScheme :scheme ;
-    skos:prefLabel "governance/en-multilingual-naming-standards.md"@en ;
-    skos:prefLabel "governance/es-estándares-archivos-multilingües.md"@es .

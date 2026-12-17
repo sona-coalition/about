@@ -9,6 +9,7 @@ The coalition's public sona: who we are, why we exist, and what we are building 
 | Path | What it is |
 | --- | --- |
 | [Strategy and Motivation](./en-strategy-and-motivation.md) | Why the coalition exists, and why now. |
+| [governance/](./governance/) | The standards and mappings the coalition runs by — starting with the multilingual naming standards. |
 
 More sections of the coalition's architecture join as they are written. Documents here are bilingual (English and Castilian Spanish) from the start.
 
