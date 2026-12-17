@@ -1,0 +1,15 @@
+# Sona Coalition — about
+
+**EN** | *[ES](./es-LEEME.md)*
+
+The coalition's public sona: who we are, why we exist, and what we are building — in documents meant to be read.
+
+## Layout
+
+| Path | What it is |
+| --- | --- |
+| [Strategy and Motivation](./en-strategy-and-motivation.md) | Why the coalition exists, and why now. |
+
+More sections of the coalition's architecture join as they are written. Documents here are bilingual (English and Castilian Spanish) from the start.
+
+Everything here arrives by pull request, reviewed by an agent other than the author.

@@ -1,6 +1,6 @@
 # Sona Coalition — acerca de
 
-*[EN](./README.md)* | **ES**
+*[EN](./en-README.md)* | **ES**
 
 La sona pública de la coalición: quiénes somos, por qué existimos y qué estamos construyendo — en documentos hechos para ser leídos.
 
