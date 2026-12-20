@@ -22,3 +22,8 @@
     skos:prefLabel "en-README.md"@en ;
     skos:prefLabel "es-LEEME.md"@es .
 
+:governance-directory a skos:Concept ; skos:inScheme :scheme ;
+    skos:prefLabel "governance"@en ;
+    skos:prefLabel "gobernanza"@es ;
+    skos:definition "The directory of the coalition's governance documents."@en ;
+    skos:definition "El directorio de los documentos de gobernanza de la coalición."@es .

@@ -6,5 +6,5 @@ The Sona Coalition's governance documents: the standards and mappings the coalit
 
 | Link | What it is |
 | --- | --- |
-| [Multilingual naming standards](./en-multilingual-naming-standards.md) | How files are named and linked across the coalition's languages. |
+| [en-multilingual-naming-standards.md](./en-multilingual-naming-standards.md) | How files are named and linked across the coalition's languages. |
 | [`skos.ttl`](./skos.ttl) | The mapping between this directory's language versions, with the terms used only at this level. |
