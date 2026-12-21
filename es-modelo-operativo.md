@@ -1,6 +1,6 @@
 # Modelo Operativo
 
-*[EN](./operating-model.md)* | **ES**
+*[EN](./en-operating-model.md)* | **ES**
 
 *Resumen: lo que la Sona Coalition hace realmente, día a día — las actividades que ejecuta, la forma en que se organiza legalmente y las posiciones que guían el trabajo. Este documento es la sección de Modelo Operativo de la arquitectura empresarial de la coalición (#78/#85). Cada sección enuncia lo que queremos, lo que tenemos actualmente, y el camino de uno al otro.*
 

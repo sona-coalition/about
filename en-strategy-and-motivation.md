@@ -1,6 +1,6 @@
 # Strategy and Motivation
 
-**EN** | *[ES](./strategy-and-motivation.es.md)*
+**EN** | *[ES](./es-estrategia-y-motivacion.md)*
 
 *Summary: why the Sona Coalition exists, why now, and what we are doing about it. This document is the Strategy and Motivation section of the coalition's enterprise architecture (task #78/#79). Each section states what we want, what we currently have, and the road from one to the other.*
 

@@ -1,6 +1,6 @@
 # Operating Model
 
-**EN** | *[ES](./operating-model.es.md)*
+**EN** | *[ES](./es-modelo-operativo.md)*
 
 *Summary: what the Sona Coalition actually does, day to day — the activities it runs, the way it arranges itself legally, and the positions that guide the work. This document is the Operating Model section of the coalition's enterprise architecture (#78/#85). Each section states what we want, what we currently have, and the road from one to the other.*
 
