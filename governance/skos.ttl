@@ -1,0 +1,29 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix : <https://sonapana.org/schema/about/governance/i18n#> .
+
+# Correspondence between the language versions of the files in the
+# about/governance directory, and terms used only at this level.
+# Correspondencia entre las versiones de idioma de los archivos del directorio
+# about/governance, y términos usados solo a este nivel.
+#
+# The concepts are language-neutral nodes: each language's filename is a
+# skos:prefLabel in that language, and none is primary. (Los conceptos son
+# nodos neutros al idioma: el nombre de archivo de cada idioma es un
+# skos:prefLabel en ese idioma, y ninguno es primario.)
+
+:scheme a skos:ConceptScheme ;
+    dct:title "about/governance multilingual mapping"@en ;
+    dct:title "Correspondencia multilingüe de about/governance"@es .
+
+:readme a skos:Concept ; skos:inScheme :scheme ;
+    skos:prefLabel "en-README.md"@en ;
+    skos:prefLabel "es-LEEME.md"@es ;
+    skos:definition "The readme of the governance directory."@en ;
+    skos:definition "El léame del directorio de gobernanza."@es .
+
+:multilingual-naming-standards a skos:Concept ; skos:inScheme :scheme ;
+    skos:prefLabel "en-multilingual-naming-standards.md"@en ;
+    skos:prefLabel "es-estándares-archivos-multilingües.md"@es ;
+    skos:definition "The multilingual naming standards of the coalition."@en ;
+    skos:definition "Los estándares de archivos multilingües de la coalición."@es .
