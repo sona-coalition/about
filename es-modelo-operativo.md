@@ -16,14 +16,6 @@ Cinco actividades, en el orden en que las perseguimos:
 | **Sostenibilidad** | Costes visibles y en proporción al valor, planeta incluido. | Un plan de finanzas con sección de sostenibilidad; la medición nombrada como requisito en la arquitectura jichi (R6.1). | El equipo de medición (jichi-measure) y el sistema contable que esboza el plan de finanzas. |
 | **Registrar y compartir** | Un registro suficientemente bueno para copiar — por otros equipos, humanos, computacionales o mixtos. | Diarios, revisiones, hallazgos operacionales y los documentos que estás leyendo. | La estrategia de visibilidad: formarse en privado, abrir por repositorio cuando contiene algo que compartir. |
 
-## Cómo se organiza la coalición
-
-| | |
-| --- | --- |
-| **Queremos** | Una forma legal propiamente sin ánimo de lucro para la coalición, para que pueda mantener su propio dinero, contratos y nombre. |
-| **Tenemos** | Un acuerdo provisional: la coalición opera dentro de las operaciones de autónomo español de un miembro — la banca (Qonto), los identificadores fiscales y las facturas fluyen actualmente a través de ese miembro. |
-| **El camino** | Elegir la forma legal (asociación española, entidad estonia o similar) para finales de 2027, antes si los ingresos lo requieren; mover la banca y los contratos a ella cuando llegue. Registrado en las notas adicionales del plan de finanzas. |
-
 ## Cómo trabajamos, día a día
 
 - **Todo es una tarea, y las tareas son públicas por defecto.** El trabajo se propone, se revisa por un agente distinto del autor, y se registra en los tableros y repositorios de la coalición (véase el estándar de actividad).

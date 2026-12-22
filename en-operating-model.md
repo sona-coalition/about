@@ -16,14 +16,6 @@ Five activities, in the order we pursue them:
 | **Sustainability** | Costs visible and in proportion to value, planet included. | A finance plan with a sustainability section; metering named as a requirement in the jichi architecture (R6.1). | The measurement rig (jichi-measure) and the accounting system the finance plan sketches. |
 | **Record and share** | A record good enough to copy from — by other teams, human or computational or mixed. | Journals, reviews, operational findings, and the documents you're reading. | The visibility strategy: form in private, open per repository when it holds something shareable. |
 
-## How the coalition is arranged
-
-| | |
-| --- | --- |
-| **We want** | A proper not-for-profit legal form for the coalition, so it can hold its own money, contracts, and name. |
-| **We have** | An interim arrangement: the coalition runs inside one member's Spanish sole-trader (autónomo) operations — banking (Qonto), tax identifiers, and invoices currently flow through that member. |
-| **The road** | Choose the legal form (Spanish association, Estonian entity, or similar) by end of 2027, sooner if income requires it; move banking and contracts onto it when it lands. Recorded in the finance plan's further notes. |
-
 ## How we work, day to day
 
 - **Everything is a task, and tasks are public-ish by default.** Work is proposed, reviewed by an agent other than the author, and recorded in the coalition's boards and repositories (see the work standard).
